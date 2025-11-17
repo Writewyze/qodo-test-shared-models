@@ -1,0 +1,13 @@
+{
+  "name": "@qodo-test/shared-models",
+  "version": "1.0.0",
+  "description": "Shared data models and validation schemas for microservices",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["models", "validation", "shared"],
+  "author": "Qodo Test",
+  "license": "MIT"
+}
