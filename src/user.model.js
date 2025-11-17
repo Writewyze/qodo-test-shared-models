@@ -6,7 +6,7 @@
 export const UserSchema = {
   id: 'string',
   username: 'string',
-  email: 'string',  // Primary email address for the user
+  emailAddress: 'string',  // Primary email address for the user
   createdAt: 'date',
   updatedAt: 'date'
 };
@@ -22,7 +22,7 @@ export const validateUser = (user) => {
     throw new Error('Username is required');
   }
   
-  if (!user.email || !user.email.includes('@')) {
+  if (!user.emailAddress || !user.emailAddress.includes('@')) {
     throw new Error('Invalid email format - must contain @');
   }
   
@@ -42,7 +42,7 @@ export const sanitizeUser = (user) => {
   return {
     id: user.id,
     username: user.username,
-    email: user.email,
+    emailAddress: user.emailAddress,
     createdAt: user.createdAt
   };
 };
